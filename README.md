@@ -1,104 +1,41 @@
-# Satyajit Portfolio
+# Satyajit Sahoo — Portfolio
 
-A modern, responsive personal portfolio website built with React.js, showcasing my skills, projects, experience, and blog posts.
+A responsive personal portfolio built with React, showcasing skills, experience, projects and education.
 
-## 🚀 Features
+**Live:** https://portfolio-sage-sigma-60.vercel.app
 
-- **Hero Section**: Eye-catching introduction with call-to-action
-- **About**: Personal background and professional summary
-- **Skills**: Technical skills and competencies
-- **Experience**: Work experience and career highlights
-- **Education**: Academic background and certifications
-- **Timeline**: Career and project timeline
-- **Projects**: Showcase of development projects with GitHub links
-- **Resume**: Downloadable resume
-- **Testimonials**: Client and colleague testimonials
-- **Blog**: Personal blog posts and technical articles
-- **Gallery**: Visual showcase of work and designs
-- **Contact**: Contact form and social links
-- **Newsletter**: Email subscription for updates
+## Sections
 
-## Technologies Used
+- Hero, with a resume download
+- About
+- Skills
+- Experience
+- Projects
+- Education
+- Contact
 
-- React.js
-- CSS3
-- React Icons
-- React Testing Library
-- Jest
+## Tech
+
+React 18 · CSS3 · React Icons · Create React App
 
 ## Getting Started
 
-### Prerequisites
-
-- Node.js (v14 or higher)
-- npm or yarn
-
-### Installation
-
-1. Clone the repository
-   ```bash
-   git clone https://github.com/satyajitdipu/portfolio.git
-   cd portfolio
-   ```
-
-2. Install dependencies
-   ```bash
-   npm install
-   ```
-
-3. Start the development server
-   ```bash
-   npm start
-   ```
-
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
-
-### Running Tests
-
 ```bash
-npm test
+npm install
+npm start        # http://localhost:3000
+npm run build    # production build in build/
 ```
-
-### Building for Production
-
-```bash
-npm run build
-```
-
-## Admin Panel (Local)
-
-An `AdminPanel` component is included on the site to let you add / edit / remove projects locally. Data is stored in the browser's `localStorage` under the key `portfolioData`. To import the bundled sample data open the Admin Panel and click **Import Defaults**. This is intentionally a lightweight local administration interface useful for demoing content without a backend.
 
 ## Project Structure
 
 ```
+public/            static assets (index.html, resume PDF, profile photo, SEO files)
 src/
-  components/
-    About.js
-    Blog.js
-    Contact.js
-    Education.js
-    Experience.js
-    Footer.js
-    Gallery.js
-    Header.js
-    Hero.js
-    Newsletter.js
-    Projects.js
-    Resume.js
-    Skills.js
-    Testimonials.js
-    Timeline.js
+  components/      one component + stylesheet per section
+  data/            portfolio content (defaultPortfolio.js)
+  utils/helpers.js shared hooks
   App.js
   index.js
-public/
-  index.html
 ```
 
-## Contributing
-
-Feel free to submit issues and enhancement requests.
-
-## License
-
-This project is private.
+To update content, edit `src/data/defaultPortfolio.js`.
