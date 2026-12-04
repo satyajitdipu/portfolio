@@ -3,11 +3,10 @@ import './Education.css';
 import { FaGraduationCap, FaCalendar, FaUniversity, FaAward, FaExternalLinkAlt } from 'react-icons/fa';
 import Reveal from './Reveal';
 
-import { useLocalStorage } from '../utils/helpers';
 import { defaultPortfolio } from '../data/defaultPortfolio';
 
 const Education = () => {
-  const [portfolio] = useLocalStorage('portfolioData', defaultPortfolio);
+  const portfolio = defaultPortfolio;
   const education = (portfolio && portfolio.education) || defaultPortfolio.education;
   const certifications = (portfolio && portfolio.certifications) || defaultPortfolio.certifications;
 

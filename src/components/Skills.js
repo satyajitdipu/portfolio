@@ -3,11 +3,10 @@ import React from 'react';
 import './Skills.css';
 import Reveal from './Reveal';
 
-import { useLocalStorage } from '../utils/helpers';
 import { defaultPortfolio } from '../data/defaultPortfolio';
 
 const Skills = () => {
-  const [portfolio] = useLocalStorage('portfolioData', defaultPortfolio);
+  const portfolio = defaultPortfolio;
   const skillCategories = (portfolio && portfolio.skills && portfolio.skills.categories) || defaultPortfolio.skills.categories;
 
   return (

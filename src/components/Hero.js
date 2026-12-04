@@ -21,11 +21,11 @@ const Hero = () => {
           <h1 className="hero-title">
             Hi, I'm <span className="gradient-text">Satyajit Sahoo</span>
           </h1>
-          <h2 className="hero-subtitle">Software Engineer — Full-Stack &amp; Backend, AI/ML Integration</h2>
+          <h2 className="hero-subtitle">Software Engineer — Python Backend &amp; GenAI Applications</h2>
           <p className="hero-description">
-            I build scalable SaaS platforms, RESTful microservices, and AI-powered features in production —
-            working across Python (Flask, FastAPI), PHP (Laravel), React.js, and AWS to turn complex
-            requirements into clean, reliable systems.
+            I build production Python applications, RESTful backend APIs, SaaS features and
+            GenAI-powered applications, working across FastAPI, Flask, Django, React.js and AWS
+            to turn complex requirements into clean, reliable systems.
           </p>
 
           <div className="hero-buttons">
@@ -44,7 +44,7 @@ const Hero = () => {
             <a href="https://github.com/satyajitdipu" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <FaGithub />
             </a>
-            <a href="https://www.linkedin.com/in/satyajit-sahoo-2457601a6/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/satyajit-sahoo-backend/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <FaLinkedin />
             </a>
             <a href="tel:+916372754900" aria-label="Phone">
@@ -72,7 +72,7 @@ const Hero = () => {
             <span>Years Experience</span>
           </div>
           <div className="floating-badge floating-badge-bottom">
-            <strong>5+</strong>
+            <strong>3</strong>
             <span>Key Projects</span>
           </div>
         </div>

@@ -4,11 +4,10 @@ import './Experience.css';
 import { FaCalendar, FaMapMarkerAlt } from 'react-icons/fa';
 import Reveal from './Reveal';
 
-import { useLocalStorage } from '../utils/helpers';
 import { defaultPortfolio } from '../data/defaultPortfolio';
 
 const Experience = () => {
-  const [portfolio] = useLocalStorage('portfolioData', defaultPortfolio);
+  const portfolio = defaultPortfolio;
   const experiences = (portfolio && portfolio.experiences) || defaultPortfolio.experiences;
 
   return (

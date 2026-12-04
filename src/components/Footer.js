@@ -20,7 +20,7 @@ const Footer = () => {
           <a href="https://github.com/satyajitdipu" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <FaGithub /> GitHub
           </a>
-          <a href="https://www.linkedin.com/in/satyajit-sahoo-2457601a6/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/satyajit-sahoo-backend/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <FaLinkedin /> LinkedIn
           </a>
         </div>

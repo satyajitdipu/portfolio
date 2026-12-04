@@ -3,7 +3,6 @@ import React, { useState } from 'react';
 import './Contact.css';
 import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaLinkedin, FaGithub } from 'react-icons/fa';
 import Reveal from './Reveal';
-import { useLocalStorage } from '../utils/helpers';
 import { defaultPortfolio } from '../data/defaultPortfolio';
 
 const iconMap = {
@@ -18,7 +17,7 @@ const socialIconMap = {
 };
 
 const Contact = () => {
-  const [portfolio] = useLocalStorage('portfolioData', defaultPortfolio);
+  const portfolio = defaultPortfolio;
   const contact = (portfolio && portfolio.contact) || defaultPortfolio.contact;
 
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });

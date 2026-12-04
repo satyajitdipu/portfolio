@@ -3,11 +3,10 @@ import React from 'react';
 import './Projects.css';
 import { FaGithub } from 'react-icons/fa';
 import Reveal from './Reveal';
-import { useLocalStorage } from '../utils/helpers';
 import { defaultPortfolio } from '../data/defaultPortfolio';
 
 const Projects = () => {
-  const [portfolio] = useLocalStorage('portfolioData', defaultPortfolio);
+  const portfolio = defaultPortfolio;
   const projects = (portfolio && portfolio.projects) || defaultPortfolio.projects;
 
   return (
